@@ -1,0 +1,13 @@
+{
+  "version": "2.5.16",
+  "notes": "自动升级测试清单（仅测试机使用，正式清单仍是 2.5.15）。点击「立即升级」应自动下载补丁并重启。",
+  "publishedAt": "2026-12-14",
+  "mandatory": false,
+  "patch": {
+    "version": "2.5.16",
+    "url": "https://github.com/youejoyjt/jieyintong-updates/releases/download/v2.5.15/JieYinTong_2.5.15_patch.asar",
+    "sha256": "22c3ae0c34c1c8555224f73f38527c34c9ea3525d4ef9b65b60e4c4949d18dcd",
+    "size": 61551781
+  },
+  "installer": null
+}
