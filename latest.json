@@ -1,18 +1,18 @@
 {
-  "version": "2.5.16",
-  "notes": "V2.5.16 自动转账模板按账套所选会计制度自动匹配：小企业会计准则、企业会计准则、民间非营利组织各一套，并新增模板导入/导出；填制凭证的附单据数移到表格右下角可直接输入，凭证打印和预览同步显示在右下角。",
+  "version": "2.5.17",
+  "notes": "V2.5.17 在 V2.5.16 基础上修正账套信息与凭证界面会计制度标签：民间非营利组织、企业会计准则账套均显示对应制度名称，不再统一显示“小企业会计准则”。V2.5.16 的三套自动转账模板（小企业会计准则、企业会计准则、民间非营利组织）、模板导入导出、附单据数表格右下角输入与打印预览同步全部保留。",
   "publishedAt": "2026-12-14",
   "mandatory": false,
   "patch": {
-    "version": "2.5.16",
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.16_patch.asar",
-    "sha256": "61f63e70e3f3bc92dfb4a8966fcd6ce3bd731fd2bccaffa5473b59fc5541842e",
-    "size": 61573762
+    "version": "2.5.17",
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.17_patch.asar",
+    "sha256": "c1592bbed9a6da5c689a7aea82af6c2619124b236717efec897ee7250324e2a9",
+    "size": 61574302
   },
   "installer": {
-    "version": "2.5.16",
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.16.exe",
-    "sha256": "379b7df1a5eb5a3eb64034b9f5c018a28cafd6878684b776281c19e443a9e036",
-    "size": 94537553
+    "version": "2.5.17",
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.17.exe",
+    "sha256": "dbbbb3095018c7fc6bffd363776ba04383537d49971124f7e79ff2eaeeb2c7b6",
+    "size": 94566658
   }
 }
