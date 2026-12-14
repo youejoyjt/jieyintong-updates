@@ -1,0 +1,18 @@
+{
+  "version": "2.5.14",
+  "notes": "V2.5.14 修复部分网络下升级提示“更新服务暂时不可用”：升级检查新增 GitHub 只读镜像，当自有更新服务器被网络拦截时自动切换；补丁和完整包同步提供镜像下载。V2.5.13 凭证日期居中版式及此前功能全部保留。",
+  "publishedAt": "2026-12-14",
+  "mandatory": false,
+  "patch": {
+    "version": "2.5.14",
+    "url": "https://github.com/youejoyjt/jieyintong-updates/releases/download/v2.5.14/JieYinTong_2.5.14_patch.asar",
+    "sha256": "7de5c0e6439cc8091df13b13823f8acc2adb56b0feb1139da36a8c996e0323b8",
+    "size": 61548110
+  },
+  "installer": {
+    "version": "2.5.14",
+    "url": "https://github.com/youejoyjt/jieyintong-updates/releases/download/v2.5.14/JieYinTong_Setup_2.5.14.exe",
+    "sha256": "ee90b8c20d6ea17fdd45d4dc0d76c6c196d14cc08b7754a37c1b3c2e1cd35daa",
+    "size": 94547873
+  }
+}
