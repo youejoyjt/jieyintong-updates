@@ -1,18 +1,18 @@
 {
-  "version": "2.5.15",
-  "notes": "V2.5.15 打开软件自动检测新版本；发现新版本时弹窗提示，点击「立即升级」后自动下载补丁、校验并重启完成升级。升级检查优先使用实时 GitHub 代理镜像，自有服务器被网络拦截时仍可快速升级。V2.5.14 的镜像回退及此前凭证、打印、自动转账等功能全部保留。",
+  "version": "2.5.16",
+  "notes": "V2.5.16 自动转账模板按账套所选会计制度自动匹配：小企业会计准则、企业会计准则、民间非营利组织各一套，并新增模板导入/导出；填制凭证的附单据数移到表格右下角可直接输入，凭证打印和预览同步显示在右下角。",
   "publishedAt": "2026-12-14",
   "mandatory": false,
   "patch": {
-    "version": "2.5.15",
-    "url": "https://github.com/youejoyjt/jieyintong-updates/releases/download/v2.5.15/JieYinTong_2.5.15_patch.asar",
-    "sha256": "22c3ae0c34c1c8555224f73f38527c34c9ea3525d4ef9b65b60e4c4949d18dcd",
-    "size": 61551781
+    "version": "2.5.16",
+    "url": "https://github.com/youejoyjt/jieyintong-updates/releases/download/v2.5.16/JieYinTong_2.5.16_patch.asar",
+    "sha256": "61f63e70e3f3bc92dfb4a8966fcd6ce3bd731fd2bccaffa5473b59fc5541842e",
+    "size": 61573762
   },
   "installer": {
-    "version": "2.5.15",
-    "url": "https://github.com/youejoyjt/jieyintong-updates/releases/download/v2.5.15/JieYinTong_Setup_2.5.15.exe",
-    "sha256": "aeb0dc594ea03c798ae3b98624b03f474d71fa7b2959b50554a832a5fc8e9a24",
-    "size": 94535600
+    "version": "2.5.16",
+    "url": "https://github.com/youejoyjt/jieyintong-updates/releases/download/v2.5.16/JieYinTong_Setup_2.5.16.exe",
+    "sha256": "379b7df1a5eb5a3eb64034b9f5c018a28cafd6878684b776281c19e443a9e036",
+    "size": 94537553
   }
 }
