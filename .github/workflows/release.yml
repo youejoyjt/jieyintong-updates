@@ -1,0 +1,32 @@
+name: publish-jieyintong-update
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'release-request.json'
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read version
+        id: meta
+        run: echo "version=$(jq -r .version release-request.json)" >> $GITHUB_OUTPUT
+      - name: Download release assets from official server
+        run: |
+          V="${{ steps.meta.outputs.version }}"
+          curl -fL --retry 5 --retry-delay 5 -o "JieYinTong_${V}_patch.asar" "https://yjpass.com/jyt/updates/JieYinTong_${V}_patch.asar"
+          curl -fL --retry 5 --retry-delay 5 -o "JieYinTong_Setup_${V}.exe" "https://yjpass.com/jyt/updates/JieYinTong_Setup_${V}.exe"
+          ls -lh
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.meta.outputs.version }}
+          name: 捷印通 V${{ steps.meta.outputs.version }}
+          body_path: RELEASE_NOTES.md
+          files: |
+            JieYinTong_${{ steps.meta.outputs.version }}_patch.asar
+            JieYinTong_Setup_${{ steps.meta.outputs.version }}.exe
+          token: ${{ github.token }}
