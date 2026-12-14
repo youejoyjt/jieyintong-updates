@@ -29,4 +29,5 @@ jobs:
           files: |
             JieYinTong_${{ steps.meta.outputs.version }}_patch.asar
             JieYinTong_Setup_${{ steps.meta.outputs.version }}.exe
+          overwrite_files: true
           token: ${{ github.token }}
