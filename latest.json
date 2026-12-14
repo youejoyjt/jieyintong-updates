@@ -5,13 +5,13 @@
   "mandatory": false,
   "patch": {
     "version": "2.5.16",
-    "url": "https://github.com/youejoyjt/jieyintong-updates/releases/download/v2.5.16/JieYinTong_2.5.16_patch.asar",
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.16_patch.asar",
     "sha256": "61f63e70e3f3bc92dfb4a8966fcd6ce3bd731fd2bccaffa5473b59fc5541842e",
     "size": 61573762
   },
   "installer": {
     "version": "2.5.16",
-    "url": "https://github.com/youejoyjt/jieyintong-updates/releases/download/v2.5.16/JieYinTong_Setup_2.5.16.exe",
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.16.exe",
     "sha256": "379b7df1a5eb5a3eb64034b9f5c018a28cafd6878684b776281c19e443a9e036",
     "size": 94537553
   }
