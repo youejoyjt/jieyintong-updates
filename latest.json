@@ -1,18 +1,18 @@
 {
   "version": "2.5.15",
-  "notes": "V2.5.15 打开软件自动检测新版本；发现新版本时弹窗提示，点击「立即升级」后自动下载补丁、校验并重启完成升级。升级检查支持 jsDelivr/GitHub 镜像，自有服务器被网络拦截时仍可升级。V2.5.14 的镜像回退及此前凭证、打印、自动转账等功能全部保留。",
+  "notes": "V2.5.15 打开软件自动检测新版本；发现新版本时弹窗提示，点击「立即升级」后自动下载补丁、校验并重启完成升级。升级检查优先使用实时 GitHub 代理镜像，自有服务器被网络拦截时仍可快速升级。V2.5.14 的镜像回退及此前凭证、打印、自动转账等功能全部保留。",
   "publishedAt": "2026-12-14",
   "mandatory": false,
   "patch": {
     "version": "2.5.15",
     "url": "https://github.com/youejoyjt/jieyintong-updates/releases/download/v2.5.15/JieYinTong_2.5.15_patch.asar",
-    "sha256": "89a09456383b0e7f19f7431516e32ab4f760afeaef6d4317740e900054e75177",
-    "size": 61551455
+    "sha256": "22c3ae0c34c1c8555224f73f38527c34c9ea3525d4ef9b65b60e4c4949d18dcd",
+    "size": 61551781
   },
   "installer": {
     "version": "2.5.15",
     "url": "https://github.com/youejoyjt/jieyintong-updates/releases/download/v2.5.15/JieYinTong_Setup_2.5.15.exe",
-    "sha256": "2268ae3ac0ad8e2f67904495c2ab73569e72d61b983a1f7f5c137cc03f923a02",
-    "size": 94531966
+    "sha256": "aeb0dc594ea03c798ae3b98624b03f474d71fa7b2959b50554a832a5fc8e9a24",
+    "size": 94535600
   }
 }
