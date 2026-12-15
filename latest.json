@@ -1,18 +1,18 @@
 {
-  "version": "2.5.21",
-  "notes": "V2.5.21 按《修改意见》改造：1）小企业会计准则预制科目按新科目表重建，共166个科目（含应交税费三级明细、应付职工薪酬9项明细、在建工程/生产性生物资产/待处理财产损溢明细，新增4403机械作业及成本类折旧、职工薪酬明细，损益类按新准则细化到明细科目）；2）填制凭证时光标在借方或贷方金额栏按 Ctrl+S 弹出“数量核算”窗口，可录入单位、数量、单价，自动计算金额，也可按已录金额反算单价或数量，保存后写入分录数量、单价、单位；3）凭证录入底部操作提示新增该快捷键说明；4）数量金额式账簿的数量栏显示单位（如“3 件”）。",
+  "version": "2.5.22",
+  "notes": "V2.5.22 科目设置修复：新增/修改科目时，基本信息里金额、数量、外币三个页签的“年初金额/年初数量/年初外币”已改为可录入输入框，保存后直接写入期初余额（按科目借贷方向自动记借方或贷方，并同步数量、外币）；年借方发生额、年贷方发生额、当前余额仍由凭证自动汇总并只读显示，避免与账簿、报表口径不一致；期初余额已确认的账套会提示先在系统设置取消确认再修改。",
   "publishedAt": "2026-12-15",
   "mandatory": false,
   "patch": {
-    "version": "2.5.21",
-    "sha256": "d0c6b0969ba3cfb1155a8d04807f33e4cadde1e3ae4d3d6ed82d2f7329485b86",
-    "size": 60330854,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.21_patch.asar"
+    "version": "2.5.22",
+    "sha256": "7de9ca185fccd3704961d87a001cf0bd640ba436fc19cd460bd1e9c8202a5eb7",
+    "size": 60333851,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.22_patch.asar"
   },
   "installer": {
-    "version": "2.5.21",
-    "sha256": "42cd26a4292b925d4e1bf30fa564c2ae77e651f40f405a3b7e897943e3abc229",
-    "size": 94603847,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.21.exe"
+    "version": "2.5.22",
+    "sha256": "6b3889522ecab5358b689149fb6cd87268486a4143048d3f9c5f18f910225018",
+    "size": 94535888,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.22.exe"
   }
 }
