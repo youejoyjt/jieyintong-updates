@@ -1,18 +1,18 @@
 {
-  "version": "2.5.23",
-  "notes": "V2.5.23 年中建账支持：账户设置→会计科目→新增/修改科目→基本信息中，金额、数量、外币三个页签的“年初数、年借方发生额、年贷方发生额”全部可手工录入，当前余额/当前数量/当前外币按科目方向自动计算（年初余额+本年增加−本年减少）。年发生额含已记账凭证，系统自动扣除凭证发生额，避免重复计算；录入值小于已记账凭证发生额时会提示。6月建账场景：录入1月1日年初数及1—5月累计借贷发生额，系统自动算出6月启用期初，资产负债表“年初数”取年初余额、“期末数”取启用期初加本期凭证，年初与期末口径分离。期初余额页修改启用期初时，年初余额自动反算，保持勾稽。",
+  "version": "2.5.24",
+  "notes": "V2.5.24 界面调整：账户设置→会计科目与账户→会计科目页面，原“+新增科目”按钮名称改为“科目设置”，功能与位置不变（点击仍打开新增科目界面）。",
   "publishedAt": "2026-12-15",
   "mandatory": false,
   "patch": {
-    "version": "2.5.23",
-    "sha256": "6b447c77896128d93b22a251c9444cb7e14470b7a201dd617c4df44ece4f3635",
+    "version": "2.5.24",
+    "sha256": "fd6b61a77f12d24502249ef12e7374d4bc8166b2dc10b024a55a61435bd03b77",
     "size": 60341300,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.23_patch.asar"
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.24_patch.asar"
   },
   "installer": {
-    "version": "2.5.23",
-    "sha256": "1746a12957c05e820aaa92ccc686078a4e1fa700ae2f80e0e1670084eabae8c5",
-    "size": 94558162,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.23.exe"
+    "version": "2.5.24",
+    "sha256": "4c89dab59fdcfae02aa540d358275868b5e069c03fb1c72abcf21673b3964322",
+    "size": 94543486,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.24.exe"
   }
 }
