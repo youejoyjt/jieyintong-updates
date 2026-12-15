@@ -1,18 +1,18 @@
 {
-  "version": "2.5.20",
-  "notes": "V2.5.20 浏览账簿支持14种账簿格式：基本三栏式、对方科目三栏式、数量三栏式、对方科目数量三栏式、外币三栏式、对方科目外币三栏式、多栏式、对方科目多栏式、应交增值税格式、借贷余多栏式、对方科目借贷余多栏式、固定资产专用格式、日记账格式、标准外币三栏式；总账明细区新增账簿格式下拉，自动匹配科目扩展信息中设置的账簿格式；补充对方科目、数量/外币期初与合计、固定资产累计折旧时间轴；修复账套数据库偶发 database is locked 导致账簿读取失败的问题（数据库连接复用与独占锁模式）。",
+  "version": "2.5.21",
+  "notes": "V2.5.21 按《修改意见》改造：1）小企业会计准则预制科目按新科目表重建，共166个科目（含应交税费三级明细、应付职工薪酬9项明细、在建工程/生产性生物资产/待处理财产损溢明细，新增4403机械作业及成本类折旧、职工薪酬明细，损益类按新准则细化到明细科目）；2）填制凭证时光标在借方或贷方金额栏按 Ctrl+S 弹出“数量核算”窗口，可录入单位、数量、单价，自动计算金额，也可按已录金额反算单价或数量，保存后写入分录数量、单价、单位；3）凭证录入底部操作提示新增该快捷键说明；4）数量金额式账簿的数量栏显示单位（如“3 件”）。",
   "publishedAt": "2026-12-15",
   "mandatory": false,
   "patch": {
-    "version": "2.5.20",
-    "sha256": "914be3cd73d9c99c8c1af8b21a3f3ed169446e379be1eabbc00913499ed40e95",
-    "size": 60317101,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.20_patch.asar"
+    "version": "2.5.21",
+    "sha256": "d0c6b0969ba3cfb1155a8d04807f33e4cadde1e3ae4d3d6ed82d2f7329485b86",
+    "size": 60330854,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.21_patch.asar"
   },
   "installer": {
-    "version": "2.5.20",
-    "sha256": "0100788df2ad488d33eba412cc070df44a5c4bf947c0d6573c5a4aafd057aa9a",
-    "size": 94548860,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.20.exe"
+    "version": "2.5.21",
+    "sha256": "42cd26a4292b925d4e1bf30fa564c2ae77e651f40f405a3b7e897943e3abc229",
+    "size": 94603847,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.21.exe"
   }
 }
