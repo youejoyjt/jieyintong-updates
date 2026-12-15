@@ -1,18 +1,18 @@
 {
-  "version": "2.5.19",
-  "notes": "V2.5.19 会计科目与账户界面按参考版式重建：左侧科目树 + 基本信息/扩展信息/专项信息/使用说明四个页签（F5–F8）；基本信息含科目代码/级别/科目停用/名称/助记符与金额·数量·外币三个统计子页，扩展信息含科目类别/账户方向/账簿格式/登账形式/辅助核算/外币/计量单位，专项信息含固定资产与补充信息，使用说明支持富文本编辑；新增科目扩展信息存储与统计接口；修复重复遮罩导致页签与快捷键无响应、科目详情读取异常的问题。",
+  "version": "2.5.20",
+  "notes": "V2.5.20 浏览账簿支持14种账簿格式：基本三栏式、对方科目三栏式、数量三栏式、对方科目数量三栏式、外币三栏式、对方科目外币三栏式、多栏式、对方科目多栏式、应交增值税格式、借贷余多栏式、对方科目借贷余多栏式、固定资产专用格式、日记账格式、标准外币三栏式；总账明细区新增账簿格式下拉，自动匹配科目扩展信息中设置的账簿格式；补充对方科目、数量/外币期初与合计、固定资产累计折旧时间轴；修复账套数据库偶发 database is locked 导致账簿读取失败的问题（数据库连接复用与独占锁模式）。",
   "publishedAt": "2026-12-15",
   "mandatory": false,
   "patch": {
-    "version": "2.5.19",
-    "sha256": "6bcb8f6c0d32cb4b37a365c3f53d8ae51eb4ddd530248f1040652aa74bcf6150",
-    "size": 61624434,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.19_patch.asar"
+    "version": "2.5.20",
+    "sha256": "914be3cd73d9c99c8c1af8b21a3f3ed169446e379be1eabbc00913499ed40e95",
+    "size": 60317101,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.20_patch.asar"
   },
   "installer": {
-    "version": "2.5.19",
-    "sha256": "b1bfff5912785c317eab7d331eb300f6af4ddca9a06c210ab92d483b8ea82aaf",
-    "size": 94515767,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.19.exe"
+    "version": "2.5.20",
+    "sha256": "0100788df2ad488d33eba412cc070df44a5c4bf947c0d6573c5a4aafd057aa9a",
+    "size": 94548860,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.20.exe"
   }
 }
