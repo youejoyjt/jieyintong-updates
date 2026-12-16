@@ -1,18 +1,18 @@
 {
-  "version": "2.5.25",
-  "notes": "V2.5.25 导航调整：主页左侧导航栏“账簿查询”分组中，“总账”按钮文字改为“账簿浏览”，“明细账”按钮文字改为“时序账”，点击功能与页面内容不变。",
+  "version": "2.5.26",
+  "notes": "V2.5.26 时序账与账簿页签调整：“时序账”改为所有经济业务不分科目、逐日逐笔按时间顺序统一展示；“账簿浏览”页签精简为“账本”（原“总账”更名），“时序账”页签同样只保留“账本”，移除明细账、科目余额表、日记账按钮。",
   "publishedAt": "2026-12-16",
   "mandatory": false,
   "patch": {
-    "version": "2.5.25",
-    "sha256": "3cacb34b87ec5db70754a430b62af2b039c0c0402a0a32a5e79bc6d2a983f97c",
-    "size": 60341375,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.25_patch.asar"
+    "version": "2.5.26",
+    "sha256": "88750228abee072d5dcfe968c41294684cf7e3faa4a0c4dad6205b181e2fe945",
+    "size": 60344872,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.26_patch.asar"
   },
   "installer": {
-    "version": "2.5.25",
-    "sha256": "605181c7c2e5ac4db3c2a2435f5072f6894dc2443861d04fcf3b328e00fb30d1",
-    "size": 94562524,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.25.exe"
+    "version": "2.5.26",
+    "sha256": "4495838ed46ee6feb169effd40b39d47d5dcb5fd6a1b5ea64fff1a3047a6c6e0",
+    "size": 94532168,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.26.exe"
   }
 }
