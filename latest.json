@@ -1,18 +1,18 @@
 {
-  "version": "2.5.33",
-  "notes": "V2.5.33 新增内置「华强商贸有限公司（演示账套）」：按小企业会计准则（2016版）预置 2026年11月至2027年1月共3个月、54张凭证，覆盖商品数量金额核算、固定资产折旧、无形资产摊销、职工薪酬计提与发放、增值税及附加税费计提，含收、付、转、记凭证类型；软件首次启动自动安装该演示账套。同步优化首页本期利润在期末结转后的显示，以及固定资产累计折旧按当前会计期间展示。",
+  "version": "2.5.34",
+  "notes": "V2.5.34 新增激活用户资料登记：软件激活时需填写单位名称、联系人、联系电话，用于售后服务、授权核对与辨认用户身份，联网后自动同步到官网后台；官网后台新增「激活用户」与「下载统计」，可查询用户资料、按版本与日期统计下载量并导出 CSV；官网软件下载页自动同步最新版本号、更新说明、文件大小与下载地址，下载统一接入统计跳转。",
   "publishedAt": "2026-12-16",
   "mandatory": false,
   "patch": {
-    "version": "2.5.33",
-    "sha256": "6460039ae7748a51fdaf01cc905b76502d973277d5e7ad5126f42ca4b6d8778a",
-    "size": 60411819,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.33_patch.asar"
+    "version": "2.5.34",
+    "sha256": "ee80e8aca3c4e1cedf7d6bad091fcc893191f1285749711841cbbb04baffca6b",
+    "size": 60419814,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.34_patch.asar"
   },
   "installer": {
-    "version": "2.5.33",
-    "sha256": "4c3926400579c1795eebb4a521fe26d3fa605412b8fef077353dbaadeb25ece1",
-    "size": 94591909,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.33.exe"
+    "version": "2.5.34",
+    "sha256": "0a1cde725a329b35249c1f7071e8918202767cfd3326cda556a8a9d9626b764d",
+    "size": 94568727,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.34.exe"
   }
 }
