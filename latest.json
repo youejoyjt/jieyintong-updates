@@ -1,18 +1,18 @@
 {
-  "version": "2.5.31",
-  "notes": "V2.5.31 修复「填制凭证、凭证审核、凭证查询、凭证记账」凭证列表显示：多借多贷凭证按分录逐行分列（如一借二贷：借方1行、贷方2行），并修复切换到以前月份查看凭证时未分列显示的问题。",
+  "version": "2.5.32",
+  "notes": "V2.5.32 修复「凭证查询」双击凭证提示未找到凭证；主菜单「明细账」按钮改为「序时账」；账簿浏览→怀旧账本隐藏查询与打印预览按钮；旧账迁移导入凭证的制单人改为实际操作员姓名；填制凭证、凭证审核、凭证查询、凭证记账 4 个页面导出 Excel 统一按借方一行、贷方逐行的分录格式。",
   "publishedAt": "2026-12-16",
   "mandatory": false,
   "patch": {
-    "version": "2.5.31",
-    "sha256": "ef7604c43bfd725bceb17bd35a62d65abb94936d7f84ba35058c199527e99391",
-    "size": 60397524,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.31_patch.asar"
+    "version": "2.5.32",
+    "sha256": "7d134eb2f61fef7327fa4dcb06fff34f996559c94093ed5b703fdc70b05c5117",
+    "size": 60398987,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.32_patch.asar"
   },
   "installer": {
-    "version": "2.5.31",
-    "sha256": "3c3b164be23a9feb63eebb0b572f02de8ef97e6c28c55f0d2edfc4cf82f225b9",
-    "size": 94563197,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.31.exe"
+    "version": "2.5.32",
+    "sha256": "2c1fe3ba6ed94f87a98738c2f69eb3a88306a7240eda4e839fccba6fdbd56d66",
+    "size": 94556484,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.32.exe"
   }
 }
