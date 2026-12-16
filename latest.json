@@ -1,18 +1,18 @@
 {
-  "version": "2.5.29",
-  "notes": "V2.5.29 修复「账簿浏览 → 怀旧账本」导出 PDF 点击保存后失败的问题，现已可正常选择保存路径并导出 A4 横向账簿 PDF。",
+  "version": "2.5.30",
+  "notes": "V2.5.30 将「小企业会计准则」统一升级为「小企业会计准则（2016版）」：会计科目体系、自动转账规则和利润表/现金流量表均按 2016 版口径运行；旧账套打开时自动补全 2016 版科目并刷新系统自动转账模板。",
   "publishedAt": "2026-12-16",
   "mandatory": false,
   "patch": {
-    "version": "2.5.29",
-    "sha256": "3b3142967dbd9c384d2d569454b29a361293c6d660c5f045d841486363bf285b",
-    "size": 60386601,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.29_patch.asar"
+    "version": "2.5.30",
+    "sha256": "8f9286a931ee7203412915f610e5dc9d5cf43650cde2ccba7056f490d7606f40",
+    "size": 60396520,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.30_patch.asar"
   },
   "installer": {
-    "version": "2.5.29",
-    "sha256": "3d1488b8268048e6ffb971e64c0cac3a52978ee30c2796a466a2546bf442314b",
-    "size": 94591116,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.29.exe"
+    "version": "2.5.30",
+    "sha256": "236d740181151ad48222a93678464746d7a9121e48fd0d70f1d295eecf13ad5b",
+    "size": 94591872,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.30.exe"
   }
 }
