@@ -1,18 +1,18 @@
 {
-  "version": "2.5.24",
-  "notes": "V2.5.24 界面调整：账户设置→会计科目与账户→会计科目页面，原“+新增科目”按钮名称改为“科目设置”，功能与位置不变（点击仍打开新增科目界面）。",
-  "publishedAt": "2026-12-15",
+  "version": "2.5.25",
+  "notes": "V2.5.25 导航调整：主页左侧导航栏“账簿查询”分组中，“总账”按钮文字改为“账簿浏览”，“明细账”按钮文字改为“时序账”，点击功能与页面内容不变。",
+  "publishedAt": "2026-12-16",
   "mandatory": false,
   "patch": {
-    "version": "2.5.24",
-    "sha256": "fd6b61a77f12d24502249ef12e7374d4bc8166b2dc10b024a55a61435bd03b77",
-    "size": 60341300,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.24_patch.asar"
+    "version": "2.5.25",
+    "sha256": "3cacb34b87ec5db70754a430b62af2b039c0c0402a0a32a5e79bc6d2a983f97c",
+    "size": 60341375,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.25_patch.asar"
   },
   "installer": {
-    "version": "2.5.24",
-    "sha256": "4c89dab59fdcfae02aa540d358275868b5e069c03fb1c72abcf21673b3964322",
-    "size": 94543486,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.24.exe"
+    "version": "2.5.25",
+    "sha256": "605181c7c2e5ac4db3c2a2435f5072f6894dc2443861d04fcf3b328e00fb30d1",
+    "size": 94562524,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.25.exe"
   }
 }
