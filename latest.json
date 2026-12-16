@@ -1,18 +1,18 @@
 {
-  "version": "2.5.30",
-  "notes": "V2.5.30 将「小企业会计准则」统一升级为「小企业会计准则（2016版）」：会计科目体系、自动转账规则和利润表/现金流量表均按 2016 版口径运行；旧账套打开时自动补全 2016 版科目并刷新系统自动转账模板。",
+  "version": "2.5.31",
+  "notes": "V2.5.31 修复「填制凭证、凭证审核、凭证查询、凭证记账」凭证列表显示：多借多贷凭证按分录逐行分列（如一借二贷：借方1行、贷方2行），并修复切换到以前月份查看凭证时未分列显示的问题。",
   "publishedAt": "2026-12-16",
   "mandatory": false,
   "patch": {
-    "version": "2.5.30",
-    "sha256": "8f9286a931ee7203412915f610e5dc9d5cf43650cde2ccba7056f490d7606f40",
-    "size": 60396520,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.30_patch.asar"
+    "version": "2.5.31",
+    "sha256": "ef7604c43bfd725bceb17bd35a62d65abb94936d7f84ba35058c199527e99391",
+    "size": 60397524,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.31_patch.asar"
   },
   "installer": {
-    "version": "2.5.30",
-    "sha256": "236d740181151ad48222a93678464746d7a9121e48fd0d70f1d295eecf13ad5b",
-    "size": 94591872,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.30.exe"
+    "version": "2.5.31",
+    "sha256": "3c3b164be23a9feb63eebb0b572f02de8ef97e6c28c55f0d2edfc4cf82f225b9",
+    "size": 94563197,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.31.exe"
   }
 }
