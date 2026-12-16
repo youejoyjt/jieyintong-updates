@@ -1,18 +1,18 @@
 {
-  "version": "2.5.27",
-  "notes": "V2.5.27 打印预览调整：时序账打印预览重新分配列宽，加宽日期、摘要、借方、贷方，缩小科目代码，数字不再折行；账簿浏览打印预览宽度适配 A4 纸张，不再超出页面范围。",
+  "version": "2.5.28",
+  "notes": "V2.5.28 新增怀旧账本：账簿浏览可切换老式绿格「总账和明细账」（封面、账簿启用及接交表、账户目录、总分类账、明细分类账，按期间自动分页并支持过次页/承前页），并支持一键导出 A4 横向 PDF。",
   "publishedAt": "2026-12-16",
   "mandatory": false,
   "patch": {
-    "version": "2.5.27",
-    "sha256": "8cc6f4f765be22e4d20f534c063ada7bd89bdd2bfd8bac342c2b7568a84b888e",
-    "size": 60349212,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.27_patch.asar"
+    "version": "2.5.28",
+    "sha256": "39683023728282326b27330dd2be26743f3261d984430bd009b69c6b28ee09e3",
+    "size": 60386484,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.28_patch.asar"
   },
   "installer": {
-    "version": "2.5.27",
-    "sha256": "4d0a8f631e436976652995c23ffdbbf38a3547e60a903dc0629c9d62eba752c8",
-    "size": 94578095,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.27.exe"
+    "version": "2.5.28",
+    "sha256": "0496753c517c31f1f323b76a12a3567555fab1b55262ea81053ea22599144223",
+    "size": 94565392,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.28.exe"
   }
 }
