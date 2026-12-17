@@ -1,18 +1,18 @@
 {
-  "version": "2.5.46",
-  "notes": "V2.5.46 自定义报表「数字」单元格强化：第 4 步「单元属性」的数字单元格填写数值后直接作为数值数据参与表中计算、合计与制证公式；修改数值时实时写回报表定义，切换步骤或预览结果一致；报表查看页修改数字仍自动重算。",
+  "version": "2.5.47",
+  "notes": "V2.5.47 自定义报表第 4 步「单元属性」输入体验优化：输入文本与数字时，输入一个字后光标保持在文字/数字末尾，可连续输入，并支持中文输入法连续录入；数字单元格去掉上下调节箭头，空值时保持空白，所填数值继续参与表中计算、合计与制证公式。",
   "publishedAt": "2026-12-17",
   "mandatory": false,
   "patch": {
-    "version": "2.5.46",
-    "sha256": "6170a9e79fed217ba0b434f3567773554d3d00a43a8395fede45b081857c03f2",
-    "size": 60649402,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.46_patch.asar"
+    "version": "2.5.47",
+    "sha256": "482514a6a260d90ae6a97ec3b887b6dcbc3715c7ec275f29952f5e4e60057775",
+    "size": 61978589,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.47_patch.asar"
   },
   "installer": {
-    "version": "2.5.46",
-    "sha256": "5080274b9d6e534c5f2724b328a9b2179890913429c542330d6dbafff366ddf5",
-    "size": 94614635,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.46.exe"
+    "version": "2.5.47",
+    "sha256": "3e20ad8ac893b3fb963d7a60d08454fb9f313e5a08a71860776c4da713420377",
+    "size": 94625892,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.47.exe"
   }
 }
