@@ -1,18 +1,18 @@
 {
-  "version": "2.5.38",
-  "notes": "V2.5.38 自定义报表制作向导升级为 5 步，新增第 3 步「列项目」：可设计项目列、行次列、金额列 1、金额列 2 的列标题、列内容口径、列宽及是否显示，支持自定义行次列标题、显示或隐藏第二金额列；表框制作步骤同步精简为报表名称、取数口径、边框与表尾说明。",
+  "version": "2.5.39",
+  "notes": "V2.5.39 自定义报表制作升级：1）向导每一步底部新增「预览当前修改」按钮，按当前会计期间实时预览尚未保存的编辑效果，第 5 步可随时重新预览；2）第 3 步列项目新增「＋ 增加列」按钮及金额列「删除」按钮，支持最多 8 个金额列，新增列可设置列标题、列内容口径（期末余额/年初余额或本期金额/本年累计金额）、列宽与显示/隐藏；项目列、行次列及金额列均支持表头列实时预览，报表预览、保存后查看、打印、Excel 导出及生成凭证同步适配动态列。",
   "publishedAt": "2026-12-17",
   "mandatory": false,
   "patch": {
-    "version": "2.5.38",
-    "sha256": "30db333db9bca8500998a1f3b633e02259c959127df31df7d27b1cb0e08e1592",
-    "size": 60555681,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.38_patch.asar"
+    "version": "2.5.39",
+    "sha256": "72e8b7cdf7476705c5bc276bd7855cb0c10f076b1ef9888e9df7221dd919f709",
+    "size": 60569767,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.39_patch.asar"
   },
   "installer": {
-    "version": "2.5.38",
-    "sha256": "e1b1dc23da2f303ca017ce45971644d2ba852f7f887dbf1751b89dc4aa3f4244",
-    "size": 94597579,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.38.exe"
+    "version": "2.5.39",
+    "sha256": "8cbc4e193d8b27138bede7c40c6bdb0f285edb8b46f6a8bc394c4e6998d8df34",
+    "size": 94586998,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.39.exe"
   }
 }
