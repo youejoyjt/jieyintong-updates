@@ -1,18 +1,18 @@
 {
-  "version": "2.5.43",
-  "notes": "V2.5.43 优化凭证显示与打印版式：填制记账凭证界面默认显示 6 行分录，没有数据时也显示 6 行（连同合计行共 7 行）；已有凭证打开时自动补齐至 6 行；打印及打印预览统一按 6 行分录 + 1 行合计排版。",
+  "version": "2.5.44",
+  "notes": "V2.5.44 开始界面（核算单位选择）优化：支持按住开始界面空白处、品牌区或卡片标题栏用鼠标拖动窗口；核算单位固定单列显示并自动编号（1号、2号……）；移除新建账套、备份、恢复按钮；新增「定位」按钮，输入单位名称或其中几个字即可筛选并自动选中对应账套。",
   "publishedAt": "2026-12-17",
   "mandatory": false,
   "patch": {
-    "version": "2.5.43",
-    "sha256": "17e31f3147852a42bb4f541a1e2a2240e96357a19cddef6aafe1549bb3877e2c",
-    "size": 60634812,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.43_patch.asar"
+    "version": "2.5.44",
+    "sha256": "b81e1f1e6cfc9a6a70e2f99c365df3a7281498a745ad1549b177e157682c574c",
+    "size": 60639581,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.44_patch.asar"
   },
   "installer": {
-    "version": "2.5.43",
-    "sha256": "737cde8277e33316233c51653d674b4fb552beee5b234d0f49f18bd7aafbad82",
-    "size": 94639145,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.43.exe"
+    "version": "2.5.44",
+    "sha256": "9c44287efa529c3fd0d3e9f9002adacfbae4997864e0381187a8e449323f0784",
+    "size": 94616374,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.44.exe"
   }
 }
