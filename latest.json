@@ -5,14 +5,14 @@
   "mandatory": false,
   "patch": {
     "version": "2.5.36",
-    "sha256": "6592c8c31d5280b5d6249a5c9f372fb82fb21d76654c2df2c9966045e2742ad5",
-    "size": 60547976,
+    "sha256": "9996364e69cb1961a668016e48f5a7462713853c3da18590e7ff3e9775396b77",
+    "size": 60547984,
     "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.36_patch.asar"
   },
   "installer": {
     "version": "2.5.36",
-    "sha256": "3f1dbaf8d0c55340d71b8c18abc3d2b3971e281b8356f1cbcbc5e78188e8d138",
-    "size": 94616489,
+    "sha256": "01e0caf91583b0fc78b526a02d2db2968cc3a3bd28c61aa6a8d8fa6b7607d2cd",
+    "size": 94641088,
     "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.36.exe"
   }
 }
