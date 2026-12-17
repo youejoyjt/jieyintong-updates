@@ -1,18 +1,18 @@
 {
-  "version": "2.5.34",
-  "notes": "V2.5.34 新增激活用户资料登记：软件激活时需填写单位名称、联系人、联系电话，用于售后服务、授权核对与辨认用户身份，联网后自动同步到官网后台；官网后台新增「激活用户」与「下载统计」，可查询用户资料、按版本与日期统计下载量并导出 CSV；官网软件下载页自动同步最新版本号、更新说明、文件大小与下载地址，下载统一接入统计跳转。",
-  "publishedAt": "2026-12-16",
+  "version": "2.5.35",
+  "notes": "V2.5.35 界面与交互优化：凭证汇总新增年度、会计期间、凭证状态选择框；往来管理、银行对账新增会计期间选择；固定资产、工资管理新增期间选择；凭证查询列表双击直接显示本张凭证；凭证审核、凭证查询、凭证记账中调出的凭证改为只读查看，不能修改保存；在只读凭证上双击会计科目可查看该科目账本。",
+  "publishedAt": "2026-12-17",
   "mandatory": false,
   "patch": {
-    "version": "2.5.34",
-    "sha256": "ee80e8aca3c4e1cedf7d6bad091fcc893191f1285749711841cbbb04baffca6b",
-    "size": 60419814,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.34_patch.asar"
+    "version": "2.5.35",
+    "sha256": "89b6ee45d0aaa0ac29ba088a23090b396814e72dff2698b62f3667a7d00d89c9",
+    "size": 60435530,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.35_patch.asar"
   },
   "installer": {
-    "version": "2.5.34",
-    "sha256": "0a1cde725a329b35249c1f7071e8918202767cfd3326cda556a8a9d9626b764d",
-    "size": 94568727,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.34.exe"
+    "version": "2.5.35",
+    "sha256": "9c2e25201fcb79feadd52036795c2ffb78a72b91363beb23105e17d69a672fb0",
+    "size": 94572336,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.35.exe"
   }
 }
