@@ -1,18 +1,18 @@
 {
-  "version": "2.5.42",
-  "notes": "V2.5.42 修复自定义报表第 1 步「表框制作」报表名称输入不稳定问题：优化科目数据异步加载后的设计器刷新逻辑，第 1~3 步不再被后台加载打断，正在输入或中文输入法组合输入期间不重绘表单，解决报表名称偶发无法输入汉字、输入丢失的问题。",
+  "version": "2.5.43",
+  "notes": "V2.5.43 优化凭证显示与打印版式：填制记账凭证界面默认显示 6 行分录，没有数据时也显示 6 行（连同合计行共 7 行）；已有凭证打开时自动补齐至 6 行；打印及打印预览统一按 6 行分录 + 1 行合计排版。",
   "publishedAt": "2026-12-17",
   "mandatory": false,
   "patch": {
-    "version": "2.5.42",
-    "sha256": "0b1df994f402a76111b48b1230aa4294afdd173e59da0ce2561c6497c7c7a8c6",
-    "size": 60634550,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.42_patch.asar"
+    "version": "2.5.43",
+    "sha256": "17e31f3147852a42bb4f541a1e2a2240e96357a19cddef6aafe1549bb3877e2c",
+    "size": 60634812,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.43_patch.asar"
   },
   "installer": {
-    "version": "2.5.42",
-    "sha256": "e2817e3f1a0eeaa51e88b6c60a29b1301c69eb19ce07676b83685fa027a8e406",
-    "size": 94611040,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.42.exe"
+    "version": "2.5.43",
+    "sha256": "737cde8277e33316233c51653d674b4fb552beee5b234d0f49f18bd7aafbad82",
+    "size": 94639145,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.43.exe"
   }
 }
