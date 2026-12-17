@@ -1,18 +1,18 @@
 {
-  "version": "2.5.41",
-  "notes": "V2.5.41 自定义报表升级：第 5 步「取数公式」改为逐单元格独立编辑，每个金额单元格（如 A1、B1、C3、C4）可单独填写账上取数科目公式；向导新增第 6 步「制证公式」，可定义并保存摘要、凭证字、借贷方科目与金额公式（支持单元格引用、四则运算、SUM/合计及 ABS），报表查看页支持按制证公式试算并逐条或批量生成记账凭证，同时保留手动选择行项目生成；制作指南、分步预览与预置模板全面适配。",
+  "version": "2.5.42",
+  "notes": "V2.5.42 修复自定义报表第 1 步「表框制作」报表名称输入不稳定问题：优化科目数据异步加载后的设计器刷新逻辑，第 1~3 步不再被后台加载打断，正在输入或中文输入法组合输入期间不重绘表单，解决报表名称偶发无法输入汉字、输入丢失的问题。",
   "publishedAt": "2026-12-17",
   "mandatory": false,
   "patch": {
-    "version": "2.5.41",
-    "sha256": "fd001dc74e4eb56229443f613a73889daaa5736e09eb3aaf60a5a5c07d146036",
-    "size": 60634073,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.41_patch.asar"
+    "version": "2.5.42",
+    "sha256": "0b1df994f402a76111b48b1230aa4294afdd173e59da0ce2561c6497c7c7a8c6",
+    "size": 60634550,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.42_patch.asar"
   },
   "installer": {
-    "version": "2.5.41",
-    "sha256": "f80e656671bdb949e3ea0601d9e82cba541197bb379c26254d0cf252326e1b81",
-    "size": 94643514,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.41.exe"
+    "version": "2.5.42",
+    "sha256": "e2817e3f1a0eeaa51e88b6c60a29b1301c69eb19ce07676b83685fa027a8e406",
+    "size": 94611040,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.42.exe"
   }
 }
