@@ -1,18 +1,18 @@
 {
-  "version": "2.5.39",
-  "notes": "V2.5.39 自定义报表制作升级：1）向导每一步底部新增「预览当前修改」按钮，按当前会计期间实时预览尚未保存的编辑效果，第 5 步可随时重新预览；2）第 3 步列项目新增「＋ 增加列」按钮及金额列「删除」按钮，支持最多 8 个金额列，新增列可设置列标题、列内容口径（期末余额/年初余额或本期金额/本年累计金额）、列宽与显示/隐藏；项目列、行次列及金额列均支持表头列实时预览，报表预览、保存后查看、打印、Excel 导出及生成凭证同步适配动态列。",
+  "version": "2.5.40",
+  "notes": "V2.5.40 自定义报表单元属性升级：制作向导新增第 4 步「单元属性」，可逐格将每个金额单元格设为「账上取数」「输入文本」或「表中计算」；表中计算支持单元格地址（A、B、C…列＋行次）、+ - * /、括号及 SUM/合计区域汇总，并检测循环引用、行列越界与除零；第 5 步取数公式仅作用于账上取数单元格，制作指南、分步预览、报表查看、打印、Excel 导出及凭证生成同步适配单元属性。",
   "publishedAt": "2026-12-17",
   "mandatory": false,
   "patch": {
-    "version": "2.5.39",
-    "sha256": "72e8b7cdf7476705c5bc276bd7855cb0c10f076b1ef9888e9df7221dd919f709",
-    "size": 60569767,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.39_patch.asar"
+    "version": "2.5.40",
+    "sha256": "fda191d25ace45cc558c1843dc67920120e56759b147f717c31e12b091906eab",
+    "size": 60594623,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.40_patch.asar"
   },
   "installer": {
-    "version": "2.5.39",
-    "sha256": "8cbc4e193d8b27138bede7c40c6bdb0f285edb8b46f6a8bc394c4e6998d8df34",
-    "size": 94586998,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.39.exe"
+    "version": "2.5.40",
+    "sha256": "22fe0dc5ee2da244ee9c1f08b0f8f452d3a6e2f8852d1f9ee396131dd7890b4e",
+    "size": 94622974,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.40.exe"
   }
 }
