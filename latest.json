@@ -1,18 +1,18 @@
 {
-  "version": "2.5.35",
-  "notes": "V2.5.35 界面与交互优化：凭证汇总新增年度、会计期间、凭证状态选择框；往来管理、银行对账新增会计期间选择；固定资产、工资管理新增期间选择；凭证查询列表双击直接显示本张凭证；凭证审核、凭证查询、凭证记账中调出的凭证改为只读查看，不能修改保存；在只读凭证上双击会计科目可查看该科目账本。",
+  "version": "2.5.36",
+  "notes": "V2.5.36 新增自定义报表：报表中心支持新建/设计企业特殊管理报表，4 步向导完成表框制作、行项目、取数公式、预览与保存；公式规则与资产负债表、利润表一致；预置 5 张制作好的参考报表可修改或复制新表；支持按报表数据生成凭证、导出 Excel 与打印；自定义报表目录排在资产负债表、利润表、现金流量表下方。",
   "publishedAt": "2026-12-17",
   "mandatory": false,
   "patch": {
-    "version": "2.5.35",
-    "sha256": "89b6ee45d0aaa0ac29ba088a23090b396814e72dff2698b62f3667a7d00d89c9",
-    "size": 60435530,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.35_patch.asar"
+    "version": "2.5.36",
+    "sha256": "6592c8c31d5280b5d6249a5c9f372fb82fb21d76654c2df2c9966045e2742ad5",
+    "size": 60547976,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.36_patch.asar"
   },
   "installer": {
-    "version": "2.5.35",
-    "sha256": "9c2e25201fcb79feadd52036795c2ffb78a72b91363beb23105e17d69a672fb0",
-    "size": 94572336,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.35.exe"
+    "version": "2.5.36",
+    "sha256": "3f1dbaf8d0c55340d71b8c18abc3d2b3971e281b8356f1cbcbc5e78188e8d138",
+    "size": 94616489,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.36.exe"
   }
 }
