@@ -1,18 +1,18 @@
 {
-  "version": "2.5.45",
-  "notes": "V2.5.45 界面与自定义报表优化：计算器弹窗支持鼠标拖动位置（按住标题栏或显示区拖动，双击复位）；自定义报表第 4 步「单元属性」新增「数字」类型，可在报表查看页表格中直接录入临时数字，并自动参与表中计算、合计与制证公式（临时数据不保存到报表定义）；顶部「报表中心」下拉菜单精简为「会计报表」「自定义报表」。",
+  "version": "2.5.46",
+  "notes": "V2.5.46 自定义报表「数字」单元格强化：第 4 步「单元属性」的数字单元格填写数值后直接作为数值数据参与表中计算、合计与制证公式；修改数值时实时写回报表定义，切换步骤或预览结果一致；报表查看页修改数字仍自动重算。",
   "publishedAt": "2026-12-17",
   "mandatory": false,
   "patch": {
-    "version": "2.5.45",
-    "sha256": "83797cc368c0864371a9e4885f2c4f02dc8f49825410750a63955c818b0f9e3b",
-    "size": 60648643,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.45_patch.asar"
+    "version": "2.5.46",
+    "sha256": "6170a9e79fed217ba0b434f3567773554d3d00a43a8395fede45b081857c03f2",
+    "size": 60649402,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.46_patch.asar"
   },
   "installer": {
-    "version": "2.5.45",
-    "sha256": "401dc76296d3bf239d53fa7e5bda9ce93cd1e8face7daa6d6be6bdfcafb94ca9",
-    "size": 94623046,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.45.exe"
+    "version": "2.5.46",
+    "sha256": "5080274b9d6e534c5f2724b328a9b2179890913429c542330d6dbafff366ddf5",
+    "size": 94614635,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.46.exe"
   }
 }
