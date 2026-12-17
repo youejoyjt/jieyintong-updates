@@ -1,18 +1,18 @@
 {
-  "version": "2.5.36",
-  "notes": "V2.5.36 新增自定义报表：报表中心支持新建/设计企业特殊管理报表，4 步向导完成表框制作、行项目、取数公式、预览与保存；公式规则与资产负债表、利润表一致；预置 5 张制作好的参考报表可修改或复制新表；支持按报表数据生成凭证、导出 Excel 与打印；自定义报表目录排在资产负债表、利润表、现金流量表下方。",
+  "version": "2.5.37",
+  "notes": "V2.5.37 调整自定义报表入口：主页左侧导航栏「会计报表」下方新增「自定义报表」按钮，可进入自定义报表中心；自定义报表目录并入会计报表顶部「报表」下拉框，排在资产负债表、利润表、现金流量表下方，选择即可直接查看。",
   "publishedAt": "2026-12-17",
   "mandatory": false,
   "patch": {
-    "version": "2.5.36",
-    "sha256": "9996364e69cb1961a668016e48f5a7462713853c3da18590e7ff3e9775396b77",
-    "size": 60547984,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.36_patch.asar"
+    "version": "2.5.37",
+    "sha256": "9fff038a492fd10df4d2c2124f15a5daa2c1c1569d2ad5f5806ff8c1b679f28f",
+    "size": 60549461,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.37_patch.asar"
   },
   "installer": {
-    "version": "2.5.36",
-    "sha256": "01e0caf91583b0fc78b526a02d2db2968cc3a3bd28c61aa6a8d8fa6b7607d2cd",
-    "size": 94641088,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.36.exe"
+    "version": "2.5.37",
+    "sha256": "4a5aaf7a35f683b8224a8f5fd1b9260f20379e957d1227b8ae5e0f845bd78e54",
+    "size": 94626107,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.37.exe"
   }
 }
