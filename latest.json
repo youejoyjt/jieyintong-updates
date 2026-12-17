@@ -1,18 +1,18 @@
 {
-  "version": "2.5.40",
-  "notes": "V2.5.40 自定义报表单元属性升级：制作向导新增第 4 步「单元属性」，可逐格将每个金额单元格设为「账上取数」「输入文本」或「表中计算」；表中计算支持单元格地址（A、B、C…列＋行次）、+ - * /、括号及 SUM/合计区域汇总，并检测循环引用、行列越界与除零；第 5 步取数公式仅作用于账上取数单元格，制作指南、分步预览、报表查看、打印、Excel 导出及凭证生成同步适配单元属性。",
+  "version": "2.5.41",
+  "notes": "V2.5.41 自定义报表升级：第 5 步「取数公式」改为逐单元格独立编辑，每个金额单元格（如 A1、B1、C3、C4）可单独填写账上取数科目公式；向导新增第 6 步「制证公式」，可定义并保存摘要、凭证字、借贷方科目与金额公式（支持单元格引用、四则运算、SUM/合计及 ABS），报表查看页支持按制证公式试算并逐条或批量生成记账凭证，同时保留手动选择行项目生成；制作指南、分步预览与预置模板全面适配。",
   "publishedAt": "2026-12-17",
   "mandatory": false,
   "patch": {
-    "version": "2.5.40",
-    "sha256": "fda191d25ace45cc558c1843dc67920120e56759b147f717c31e12b091906eab",
-    "size": 60594623,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.40_patch.asar"
+    "version": "2.5.41",
+    "sha256": "fd001dc74e4eb56229443f613a73889daaa5736e09eb3aaf60a5a5c07d146036",
+    "size": 60634073,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.41_patch.asar"
   },
   "installer": {
-    "version": "2.5.40",
-    "sha256": "22fe0dc5ee2da244ee9c1f08b0f8f452d3a6e2f8852d1f9ee396131dd7890b4e",
-    "size": 94622974,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.40.exe"
+    "version": "2.5.41",
+    "sha256": "f80e656671bdb949e3ea0601d9e82cba541197bb379c26254d0cf252326e1b81",
+    "size": 94643514,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.41.exe"
   }
 }
