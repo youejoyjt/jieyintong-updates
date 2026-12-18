@@ -1,18 +1,18 @@
 {
-  "version": "2.5.54",
-  "notes": "V2.5.54 科目与操作员体验优化：填制凭证会计科目下拉显示到三级科目时，科目编码按实际长度自适应显示，不再与科目名称文字重叠；凭证审核工具栏新增「取消审核」按钮，可将已审核凭证退回未审核；系统设置操作员与权限新增「修改」按钮，可修改操作员的工号、姓名、密码、性别、电话、邮箱、角色、状态与功能权限。",
+  "version": "2.5.55",
+  "notes": "V2.5.55 审核签名与功能盒优化：凭证审核、取消审核、记账、制单的签章统一签当前操作员的姓名，不再出现岗位/角色字样；凭证查询、凭证审核、凭证记账列表的「审核」列直接显示审核人姓名；内置演示账套操作员改为真实姓名（张小敏、李建国），老账套进入时自动规范化；登录进入账套后悬浮功能盒默认自动显示，无需手动打开。",
   "publishedAt": "2026-12-18",
   "mandatory": false,
   "patch": {
-    "version": "2.5.54",
-    "sha256": "991beab39afd43c50b6c02f32fdb0853959b52d0901e7676c1207ddb62040ddb",
-    "size": 62052574,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.54_patch.asar"
+    "version": "2.5.55",
+    "sha256": "0dbdde26c583f45074c8a59732129dbcc4127cf027c1d98bbac9c893e149da16",
+    "size": 62054173,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.55_patch.asar"
   },
   "installer": {
-    "version": "2.5.54",
-    "sha256": "00e8eba12d59aa5731934055547b6c4699c53170b73fb55ea5abe3f7bb47bd85",
-    "size": 94689719,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.54.exe"
+    "version": "2.5.55",
+    "sha256": "ba5e345c88810b21423524f6061bfc1f126ca7be7b83c1b96dd5e75114f9ebd6",
+    "size": 94783618,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.55.exe"
   }
 }
