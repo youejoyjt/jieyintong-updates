@@ -1,18 +1,18 @@
 {
-  "version": "2.5.52",
-  "notes": "V2.5.52 界面与报表优化：主界面顶部在「切换操作员」后增加「切换账套」按钮；主工具栏「退出系统」改为「退出」，点击直接退出软件；自制报表查看界面新增「打印预览」按钮；凭证汇总表资产类与权益类行数不一致时按最多行排版，多出的行自动留空对齐。",
+  "version": "2.5.53",
+  "notes": "V2.5.53 账簿打印排版升级：科目余额表打印预览按 A4 横向排版，内容超出自动分为 2 页、3 页等多页；时序账打印预览按 A4 纵向排版，同样按内容自动多页排版；每页自动重复账簿标题、单位、会计期间与表头，并标注页码，合计行保留在末页。",
   "publishedAt": "2026-12-18",
   "mandatory": false,
   "patch": {
-    "version": "2.5.52",
-    "sha256": "c22aa7149b0f78d67ff027e71da5918824264cc729ff8e1985fb857f0447fe81",
-    "size": 62033331,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.52_patch.asar"
+    "version": "2.5.53",
+    "sha256": "7ea9dfb14fda0d9702f2d67174a8c43ea923118ff895c90869cd94e9604c70e2",
+    "size": 62042485,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.53_patch.asar"
   },
   "installer": {
-    "version": "2.5.52",
-    "sha256": "53b1987d5d1f34a50e2e60ea5a5ec35951574ed4d1a00da8b27c3dcc8d0d5369",
-    "size": 94694204,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.52.exe"
+    "version": "2.5.53",
+    "sha256": "1027da47977b0f2e87f0f440f9bbd5be2799060d14560ad5fccc85faa913c41f",
+    "size": 94683234,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.53.exe"
   }
 }
