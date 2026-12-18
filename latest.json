@@ -1,18 +1,18 @@
 {
-  "version": "2.5.51",
-  "notes": "V2.5.51 凭证打印分页优化：凭证打印预览与打印时每张凭证固定显示 6 行；超过 6 行从第 7 行起自动另起一张继续显示，超过 12 行再另起一张，续页保留原凭证号并标注本凭证第几页。",
+  "version": "2.5.52",
+  "notes": "V2.5.52 界面与报表优化：主界面顶部在「切换操作员」后增加「切换账套」按钮；主工具栏「退出系统」改为「退出」，点击直接退出软件；自制报表查看界面新增「打印预览」按钮；凭证汇总表资产类与权益类行数不一致时按最多行排版，多出的行自动留空对齐。",
   "publishedAt": "2026-12-18",
   "mandatory": false,
   "patch": {
-    "version": "2.5.51",
-    "sha256": "51ee86f8a0563e7dcad371af125c6006bb89bcd344bae75149806f65915ca55f",
-    "size": 62027455,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.51_patch.asar"
+    "version": "2.5.52",
+    "sha256": "c22aa7149b0f78d67ff027e71da5918824264cc729ff8e1985fb857f0447fe81",
+    "size": 62033331,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.52_patch.asar"
   },
   "installer": {
-    "version": "2.5.51",
-    "sha256": "e2201b303c202c9ac2a531b2986c87d6731840072e92cec890b111bc5018d242",
-    "size": 94657073,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.51.exe"
+    "version": "2.5.52",
+    "sha256": "53b1987d5d1f34a50e2e60ea5a5ec35951574ed4d1a00da8b27c3dcc8d0d5369",
+    "size": 94694204,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.52.exe"
   }
 }
