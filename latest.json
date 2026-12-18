@@ -1,18 +1,18 @@
 {
-  "version": "2.5.47",
-  "notes": "V2.5.47 自定义报表第 4 步「单元属性」输入体验优化：输入文本与数字时，输入一个字后光标保持在文字/数字末尾，可连续输入，并支持中文输入法连续录入；数字单元格去掉上下调节箭头，空值时保持空白，所填数值继续参与表中计算、合计与制证公式。",
-  "publishedAt": "2026-12-17",
+  "version": "2.5.48",
+  "notes": "V2.5.48 新增悬浮「功能盒」工具窗：可悬浮并拖出软件界面、拖动标题栏移动、右下角缩放；可把左侧导航、顶部菜单或常用按钮拖入功能盒并拖动排序；支持开盒/闭盒两种状态，闭盒后按钮一键执行原功能；F9 显示、F10 隐藏；底部「显示/隐藏」控制下次启动是否显示，并自动记忆；默认显示 6 行，按钮增多时自动增加行数。",
+  "publishedAt": "2026-12-18",
   "mandatory": false,
   "patch": {
-    "version": "2.5.47",
-    "sha256": "482514a6a260d90ae6a97ec3b887b6dcbc3715c7ec275f29952f5e4e60057775",
-    "size": 61978589,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.47_patch.asar"
+    "version": "2.5.48",
+    "sha256": "b36db31d2b917c94a69de8464f7c02dbf28489bc1db374cb23e3f0e736c04a7f",
+    "size": 62023223,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.48_patch.asar"
   },
   "installer": {
-    "version": "2.5.47",
-    "sha256": "3e20ad8ac893b3fb963d7a60d08454fb9f313e5a08a71860776c4da713420377",
-    "size": 94625892,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.47.exe"
+    "version": "2.5.48",
+    "sha256": "5b42a5cd9f4dba7355d079d7443c1f787b03a11dddef2007a2c2760ade5fded7",
+    "size": 94634021,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.48.exe"
   }
 }
