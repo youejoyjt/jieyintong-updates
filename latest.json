@@ -1,18 +1,18 @@
 {
-  "version": "2.5.53",
-  "notes": "V2.5.53 账簿打印排版升级：科目余额表打印预览按 A4 横向排版，内容超出自动分为 2 页、3 页等多页；时序账打印预览按 A4 纵向排版，同样按内容自动多页排版；每页自动重复账簿标题、单位、会计期间与表头，并标注页码，合计行保留在末页。",
+  "version": "2.5.54",
+  "notes": "V2.5.54 科目与操作员体验优化：填制凭证会计科目下拉显示到三级科目时，科目编码按实际长度自适应显示，不再与科目名称文字重叠；凭证审核工具栏新增「取消审核」按钮，可将已审核凭证退回未审核；系统设置操作员与权限新增「修改」按钮，可修改操作员的工号、姓名、密码、性别、电话、邮箱、角色、状态与功能权限。",
   "publishedAt": "2026-12-18",
   "mandatory": false,
   "patch": {
-    "version": "2.5.53",
-    "sha256": "7ea9dfb14fda0d9702f2d67174a8c43ea923118ff895c90869cd94e9604c70e2",
-    "size": 62042485,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.53_patch.asar"
+    "version": "2.5.54",
+    "sha256": "991beab39afd43c50b6c02f32fdb0853959b52d0901e7676c1207ddb62040ddb",
+    "size": 62052574,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.54_patch.asar"
   },
   "installer": {
-    "version": "2.5.53",
-    "sha256": "1027da47977b0f2e87f0f440f9bbd5be2799060d14560ad5fccc85faa913c41f",
-    "size": 94683234,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.53.exe"
+    "version": "2.5.54",
+    "sha256": "00e8eba12d59aa5731934055547b6c4699c53170b73fb55ea5abe3f7bb47bd85",
+    "size": 94689719,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.54.exe"
   }
 }
