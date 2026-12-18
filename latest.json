@@ -1,18 +1,18 @@
 {
-  "version": "2.5.48",
-  "notes": "V2.5.48 新增悬浮「功能盒」工具窗：可悬浮并拖出软件界面、拖动标题栏移动、右下角缩放；可把左侧导航、顶部菜单或常用按钮拖入功能盒并拖动排序；支持开盒/闭盒两种状态，闭盒后按钮一键执行原功能；F9 显示、F10 隐藏；底部「显示/隐藏」控制下次启动是否显示，并自动记忆；默认显示 6 行，按钮增多时自动增加行数。",
+  "version": "2.5.50",
+  "notes": "V2.5.50 界面文字优化：顶部「报表中心」菜单和左侧导航的「自定义报表」按钮统一更名为「自制报表」，入口位置与功能保持不变。",
   "publishedAt": "2026-12-18",
   "mandatory": false,
   "patch": {
-    "version": "2.5.48",
-    "sha256": "b36db31d2b917c94a69de8464f7c02dbf28489bc1db374cb23e3f0e736c04a7f",
-    "size": 62023223,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.48_patch.asar"
+    "version": "2.5.50",
+    "sha256": "3bfcbdb741b4b18967b535566f5ef48469ef1883d6374e3b8e8945c0d717655e",
+    "size": 62026342,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.50_patch.asar"
   },
   "installer": {
-    "version": "2.5.48",
-    "sha256": "5b42a5cd9f4dba7355d079d7443c1f787b03a11dddef2007a2c2760ade5fded7",
-    "size": 94634021,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.48.exe"
+    "version": "2.5.50",
+    "sha256": "654030a7fc17a29c24ce74a8b8d8216d988fc7e3be4dec842cf3342f74e3f852",
+    "size": 94652657,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.50.exe"
   }
 }
