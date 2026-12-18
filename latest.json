@@ -1,18 +1,18 @@
 {
-  "version": "2.5.50",
-  "notes": "V2.5.50 界面文字优化：顶部「报表中心」菜单和左侧导航的「自定义报表」按钮统一更名为「自制报表」，入口位置与功能保持不变。",
+  "version": "2.5.51",
+  "notes": "V2.5.51 凭证打印分页优化：凭证打印预览与打印时每张凭证固定显示 6 行；超过 6 行从第 7 行起自动另起一张继续显示，超过 12 行再另起一张，续页保留原凭证号并标注本凭证第几页。",
   "publishedAt": "2026-12-18",
   "mandatory": false,
   "patch": {
-    "version": "2.5.50",
-    "sha256": "3bfcbdb741b4b18967b535566f5ef48469ef1883d6374e3b8e8945c0d717655e",
-    "size": 62026342,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.50_patch.asar"
+    "version": "2.5.51",
+    "sha256": "51ee86f8a0563e7dcad371af125c6006bb89bcd344bae75149806f65915ca55f",
+    "size": 62027455,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.51_patch.asar"
   },
   "installer": {
-    "version": "2.5.50",
-    "sha256": "654030a7fc17a29c24ce74a8b8d8216d988fc7e3be4dec842cf3342f74e3f852",
-    "size": 94652657,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.50.exe"
+    "version": "2.5.51",
+    "sha256": "e2201b303c202c9ac2a531b2986c87d6731840072e92cec890b111bc5018d242",
+    "size": 94657073,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.51.exe"
   }
 }
