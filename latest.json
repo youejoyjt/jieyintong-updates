@@ -1,18 +1,18 @@
 {
-  "version": "2.5.60",
-  "notes": "V2.5.60 修复「凭证汇总」切换账套后仍显示上一账套数据的问题：凭证汇总缓存改为按当前账套标识隔离，点击切换账套时立即作废旧账套汇总缓存与筛选条件（含科目排除项），重新进入凭证汇总时重新取数；同时对加载过程中发生账套切换的情况丢弃旧账套返回结果并按新账套重载，避免串账套显示。",
+  "version": "2.5.61",
+  "notes": "V2.5.61 小企业会计准则（2016版）资产负债表预置为标准版（会小企01表）：按标准格式设置资产行次 1-30、负债和所有者权益行次 31-53 及分节标题，左右两栏逐行对齐；同步更新各项目取数公式（货币资金、存货及其中明细、固定资产原价/累计折旧/账面价值、无形资产、开发支出、流动负债、非流动负债、所有者权益及各项合计），合计行按标准行次自动汇总，未分配利润按本年利润与利润分配自动计算；表头增加「会小企01表」，表尾增加单位负责人、财会负责人、复核、制表签名栏；取数公式弹窗、手工调整与 Excel 导出同步适配标准行次。",
   "publishedAt": "2026-12-19",
   "mandatory": false,
   "patch": {
-    "version": "2.5.60",
-    "sha256": "a42d9d0b09a39ca04892e89ca86ec81d8645e1ca824b8005d98cf8982d9abc28",
-    "size": 62078122,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.60_patch.asar"
+    "version": "2.5.61",
+    "sha256": "016fa0e73a6c507ef62082f0234be8493137138b3a4c4246e75b561c758e7595",
+    "size": 62086486,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.61_patch.asar"
   },
   "installer": {
-    "version": "2.5.60",
-    "sha256": "64fa0f2bb41e806a6c5286aedd0a23c86fe3578c08bbe0a1ebe7ec81d1bbe8b1",
-    "size": 94832964,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.60.exe"
+    "version": "2.5.61",
+    "sha256": "aeb8f3c671c6a3d6d5836d7ad050ccef54c40e282e05ca3c66e17da838336000",
+    "size": 94841384,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.61.exe"
   }
 }
