@@ -1,18 +1,18 @@
 {
-  "version": "2.5.55",
-  "notes": "V2.5.55 审核签名与功能盒优化：凭证审核、取消审核、记账、制单的签章统一签当前操作员的姓名，不再出现岗位/角色字样；凭证查询、凭证审核、凭证记账列表的「审核」列直接显示审核人姓名；内置演示账套操作员改为真实姓名（张小敏、李建国），老账套进入时自动规范化；登录进入账套后悬浮功能盒默认自动显示，无需手动打开。",
-  "publishedAt": "2026-12-18",
+  "version": "2.5.56",
+  "notes": "V2.5.56 科目余额表增强：《科目余额表》工具栏新增「仅显示总账科目」和「年借贷方发生额」两个选项按钮。勾选「仅显示总账科目」后只显示一级（总账）科目及其汇总金额；勾选「年借贷方发生额」后增加「本年累计借方」「本年累计贷方」两列，显示年初至所选期间的累计发生额（含年中启用的期初累计数），合计行、A4 横向打印预览与导出 Excel 同步支持。",
+  "publishedAt": "2026-12-19",
   "mandatory": false,
   "patch": {
-    "version": "2.5.55",
-    "sha256": "0dbdde26c583f45074c8a59732129dbcc4127cf027c1d98bbac9c893e149da16",
-    "size": 62054173,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.55_patch.asar"
+    "version": "2.5.56",
+    "sha256": "af79ad5598d93c178cb309534c77b3b25f95f3fd8822d8ce6094db072594f5be",
+    "size": 62057111,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.56_patch.asar"
   },
   "installer": {
-    "version": "2.5.55",
-    "sha256": "ba5e345c88810b21423524f6061bfc1f126ca7be7b83c1b96dd5e75114f9ebd6",
-    "size": 94783618,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.55.exe"
+    "version": "2.5.56",
+    "sha256": "dcf8c5dc5a9341a49aa573d2f23b3fe3be151c0ad385e1fbab0b76ee1df46f5e",
+    "size": 94803709,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.56.exe"
   }
 }
