@@ -1,18 +1,18 @@
 {
-  "version": "2.5.64",
-  "notes": "V2.5.64 凭证签章关系修正：制证签名记录制单人、复核签名记录复核操作员、记账签名记录记账操作员；主管直接审核凭证时同时签主管签审和复核签名；如果凭证已由其他操作员复核，主管再签审只补签主管签审、不覆盖原复核人。同时在凭证审核界面为主管增加“主管签审”按钮，凭证查看底部“制单”改为显示该凭证的实际制单人。",
+  "version": "2.5.65",
+  "notes": "V2.5.65 修复记账凭证汇总表漏计：每次进入凭证汇总均按最新凭证重新取数；自动凭证号范围不再固化为筛选条件，新增凭证后重新进入凭证汇总即可显示最新凭证张数与合计，同时保留按年度、期间、状态和凭证号范围筛选的功能。",
   "publishedAt": "2026-12-19",
   "mandatory": false,
   "patch": {
-    "version": "2.5.64",
-    "sha256": "542051329f70260f00cb2c4638dac774a503176dd016c9c2cb8175bf0bfe0f6b",
-    "size": 62109361,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.64_patch.asar"
+    "version": "2.5.65",
+    "sha256": "c54f9ec7026cfbd84e6cf34dc82fa03e3491dcc51660e5040b488d6ec27eb0c1",
+    "size": 62109668,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.65_patch.asar"
   },
   "installer": {
-    "version": "2.5.64",
-    "sha256": "717d5e25b69602f381e338f0ebddebfc104550748afef4db21e07f4896b0101f",
-    "size": 94890259,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.64.exe"
+    "version": "2.5.65",
+    "sha256": "6773bfae360e45811919e192610f8c5f41da8af05b6e25c3fd81fcf4a21f471a",
+    "size": 94929125,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.65.exe"
   }
 }
