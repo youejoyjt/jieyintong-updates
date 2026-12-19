@@ -1,18 +1,18 @@
 {
-  "version": "2.5.58",
-  "notes": "V2.5.58 两项优化：①「凭证查询」双击浏览凭证时固定按 6 行显示（空行同样展示，加上合计行共 7 行，与填制凭证版式一致）；②「自制报表」制作向导第 6 步「制证公式」页面底部「预览当前修改」按钮前新增「预览凭证」按钮，点击后按当前报表数据与制证公式试算并显示拟生成的记账凭证（六行版式、含合计行），仅预览不生成凭证。",
+  "version": "2.5.59",
+  "notes": "V2.5.59 新增「空白报表模板」：在自制报表中预置一张与示例图一致的空白表格模板——表头为「项目、A列、B列、C列、D列、E列、F列、G列、H列、I列、合计」共 11 列（无行次列），数据行为「1行」至「16行」，最后一行「合计」，全部单元格空白、实线网格；可在「新建报表」的模板列表中选择使用，或在报表目录中查看、修改、复制为新表；已有账套升级后自动补种该模板。同时金额列上限由 8 列调整为 12 列，以适配 A~I 列 + 合计列。",
   "publishedAt": "2026-12-19",
   "mandatory": false,
   "patch": {
-    "version": "2.5.58",
-    "sha256": "7f31c37f1abaa88a64ef79564f032b0a339e1d42af8b6ee2fc6da19b4b4aac65",
-    "size": 62070469,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.58_patch.asar"
+    "version": "2.5.59",
+    "sha256": "e433e3954d767d9c928fde27d296b24579090e88955dd29acf8630580a0c5b09",
+    "size": 62074297,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.59_patch.asar"
   },
   "installer": {
-    "version": "2.5.58",
-    "sha256": "0deff8e0079faa81a0f083774a7720e5570629406c2b624b0b397a30ca058d83",
-    "size": 94849463,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.58.exe"
+    "version": "2.5.59",
+    "sha256": "ec707cdd46a792b6651d9d924c6733c678ca51e729d86e79e51669d5417cc854",
+    "size": 94792803,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.59.exe"
   }
 }
