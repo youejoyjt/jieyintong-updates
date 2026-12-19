@@ -1,18 +1,18 @@
 {
-  "version": "2.5.59",
-  "notes": "V2.5.59 新增「空白报表模板」：在自制报表中预置一张与示例图一致的空白表格模板——表头为「项目、A列、B列、C列、D列、E列、F列、G列、H列、I列、合计」共 11 列（无行次列），数据行为「1行」至「16行」，最后一行「合计」，全部单元格空白、实线网格；可在「新建报表」的模板列表中选择使用，或在报表目录中查看、修改、复制为新表；已有账套升级后自动补种该模板。同时金额列上限由 8 列调整为 12 列，以适配 A~I 列 + 合计列。",
+  "version": "2.5.60",
+  "notes": "V2.5.60 修复「凭证汇总」切换账套后仍显示上一账套数据的问题：凭证汇总缓存改为按当前账套标识隔离，点击切换账套时立即作废旧账套汇总缓存与筛选条件（含科目排除项），重新进入凭证汇总时重新取数；同时对加载过程中发生账套切换的情况丢弃旧账套返回结果并按新账套重载，避免串账套显示。",
   "publishedAt": "2026-12-19",
   "mandatory": false,
   "patch": {
-    "version": "2.5.59",
-    "sha256": "e433e3954d767d9c928fde27d296b24579090e88955dd29acf8630580a0c5b09",
-    "size": 62074297,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.59_patch.asar"
+    "version": "2.5.60",
+    "sha256": "a42d9d0b09a39ca04892e89ca86ec81d8645e1ca824b8005d98cf8982d9abc28",
+    "size": 62078122,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.60_patch.asar"
   },
   "installer": {
-    "version": "2.5.59",
-    "sha256": "ec707cdd46a792b6651d9d924c6733c678ca51e729d86e79e51669d5417cc854",
-    "size": 94792803,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.59.exe"
+    "version": "2.5.60",
+    "sha256": "64fa0f2bb41e806a6c5286aedd0a23c86fe3578c08bbe0a1ebe7ec81d1bbe8b1",
+    "size": 94832964,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.60.exe"
   }
 }
