@@ -1,18 +1,18 @@
 {
-  "version": "2.5.56",
-  "notes": "V2.5.56 科目余额表增强：《科目余额表》工具栏新增「仅显示总账科目」和「年借贷方发生额」两个选项按钮。勾选「仅显示总账科目」后只显示一级（总账）科目及其汇总金额；勾选「年借贷方发生额」后增加「本年累计借方」「本年累计贷方」两列，显示年初至所选期间的累计发生额（含年中启用的期初累计数），合计行、A4 横向打印预览与导出 Excel 同步支持。",
+  "version": "2.5.57",
+  "notes": "V2.5.57 凭证审核与签章关系优化：①「凭证审核」界面工具栏去掉「删除」按钮；② 记账凭证签章按实际操作人签名——制证签名=制单人、复核签名=审核人、记账签名=记账人；具有主管身份的操作员审核凭证时，同时签「复核签名」和「主管签审」，取消审核时同步清除；历史凭证与演示账套已按此规则补齐主管签审。",
   "publishedAt": "2026-12-19",
   "mandatory": false,
   "patch": {
-    "version": "2.5.56",
-    "sha256": "af79ad5598d93c178cb309534c77b3b25f95f3fd8822d8ce6094db072594f5be",
-    "size": 62057111,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.56_patch.asar"
+    "version": "2.5.57",
+    "sha256": "4f2a99e3db9d2365332c4973340573cc0cb16865fd16615b66ac21975fe8e814",
+    "size": 62059264,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.57_patch.asar"
   },
   "installer": {
-    "version": "2.5.56",
-    "sha256": "dcf8c5dc5a9341a49aa573d2f23b3fe3be151c0ad385e1fbab0b76ee1df46f5e",
-    "size": 94803709,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.56.exe"
+    "version": "2.5.57",
+    "sha256": "300c1baca4d1e89bee99edcaf2e798bd3399d67fde76a7b8fbd706ab99fab200",
+    "size": 94775329,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.57.exe"
   }
 }
