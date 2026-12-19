@@ -1,18 +1,18 @@
 {
-  "version": "2.5.63",
-  "notes": "V2.5.63 账套管理新增「修改核算单位信息」：账套管理工具栏及每个账套行均可打开修改对话框，按「基本信息 / 补充信息」页签可修改单位名称、单位编号、会计制度、启用年月（年度与月份，并联动显示会计年度与核算期）、会计主管、本位币，以及纳税人识别号、联系电话、单位地址等信息；保存后立即更新当前账套标题栏、系统设置与账套列表，修改启用年月且账套尚未结转后续期间时同步调整当前会计年度与核算期。",
+  "version": "2.5.64",
+  "notes": "V2.5.64 凭证签章关系修正：制证签名记录制单人、复核签名记录复核操作员、记账签名记录记账操作员；主管直接审核凭证时同时签主管签审和复核签名；如果凭证已由其他操作员复核，主管再签审只补签主管签审、不覆盖原复核人。同时在凭证审核界面为主管增加“主管签审”按钮，凭证查看底部“制单”改为显示该凭证的实际制单人。",
   "publishedAt": "2026-12-19",
   "mandatory": false,
   "patch": {
-    "version": "2.5.63",
-    "sha256": "8e95f99e7339fae9758165446a377aa0556ca743945674fd08192bad06a6a99f",
-    "size": 62108395,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.63_patch.asar"
+    "version": "2.5.64",
+    "sha256": "542051329f70260f00cb2c4638dac774a503176dd016c9c2cb8175bf0bfe0f6b",
+    "size": 62109361,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.64_patch.asar"
   },
   "installer": {
-    "version": "2.5.63",
-    "sha256": "b71d55673b0a86437e5257ed96c343b41f6e111324110997a562beefb470513f",
-    "size": 94874191,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.63.exe"
+    "version": "2.5.64",
+    "sha256": "717d5e25b69602f381e338f0ebddebfc104550748afef4db21e07f4896b0101f",
+    "size": 94890259,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.64.exe"
   }
 }
