@@ -1,18 +1,18 @@
 {
-  "version": "2.5.67",
-  "notes": "V2.5.67：填制凭证用首号/前号/后号/尾号浏览凭证保持6行显示；填制凭证（记账凭证）窗口可拖到主界面之外；切换账号时不再闪现其他界面，直接进入所选账号；填制凭证、凭证审核、凭证查询、凭证汇总、凭证记账升级为可自由移动的独立窗口，支持多窗口同时操作并记住窗口位置。",
+  "version": "2.5.68",
+  "notes": "V2.5.68：填制凭证（记账凭证）改为纯表单独立窗口，调出时只显示记账凭证表单，不再显示后方的凭证列表和黑色遮罩；记账凭证窗口支持用鼠标按住顶部标题栏拖动，可自由移动到主界面或窗口范围之外，并记住窗口位置。",
   "publishedAt": "2026-12-20",
   "mandatory": false,
   "patch": {
-    "version": "2.5.67",
-    "sha256": "f192e5ccff3cc564cac5050d4b3b72a5b1d05ca17fb4ef3b0c33272825840c64",
-    "size": 62122717,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.67_patch.asar"
+    "version": "2.5.68",
+    "sha256": "9b3e5b7314083de3dccb90d9e0d3f77ff2aa4cfebf08a5224aff35e786046986",
+    "size": 62129737,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.68_patch.asar"
   },
   "installer": {
-    "version": "2.5.67",
-    "sha256": "9dc51a4145b64e0130c32f292ec9bc570a93b85a4d126ed9f8441e70815295b5",
-    "size": 94907993,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.67.exe"
+    "version": "2.5.68",
+    "sha256": "4df1a9ea1d8c9fc5452a854c545a2245edb50fde88d7046244ee3f16d47310aa",
+    "size": 94903673,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.68.exe"
   }
 }
