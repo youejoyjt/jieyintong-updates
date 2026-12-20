@@ -1,18 +1,18 @@
 {
-  "version": "2.5.69",
-  "notes": "V2.5.69：修复填制凭证（记账凭证）独立窗口一拖动就逐渐放大、不可控的问题。记账凭证窗口改为无边框纯表单窗口，改用系统原生窗口拖动区域按住顶部标题栏拖动，拖动过程中窗口尺寸保持不变，可自由移动并拖出主界面范围；保留右上角关闭与底部退出按钮。首次升级会自动重置旧版拖动膨胀留下的窗口尺寸，恢复默认位置和大小。",
+  "version": "2.5.72",
+  "notes": "V2.5.72：在「报表中心 → 会计报表」工具栏新增「取数公式规则说明」按钮（「取数公式」弹窗内也有「查看完整取数公式规则说明」入口）。说明分「资产负债表 / 利润表 / 现金流量表」三个页签：资产负债表——公式格式、常用行默认公式对照表、取数口径（期末/年初两列）、12 条规则、符号说明表、8 个示例、11 项报错排查；利润表——发生额取数与行方向、行次与默认公式对照表、12 条规则、符号说明表、8 个示例、12 项报错排查；现金流量表——自动取数原理、小企业/企业准则两张分类规则表、报表项目结构、常用业务归类速查、11 条规则、10 项问题排查。支持页签切换与章节快捷跳转。",
   "publishedAt": "2026-12-20",
   "mandatory": false,
   "patch": {
-    "version": "2.5.69",
-    "sha256": "752c7373e52a8e774f0a80db3bb00846dc940ffa79052773d8819e55eee9bd07",
-    "size": 62128948,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.69_patch.asar"
+    "version": "2.5.72",
+    "sha256": "930ec83883dac6ae2190dfc4c9406baee303ad75f86826c982dd2c44d35cbe51",
+    "size": 62272625,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.72_patch.asar"
   },
   "installer": {
-    "version": "2.5.69",
-    "sha256": "7308e1a32c0fcb6d6410e9d8aec941e4678a38f0d22d7d594f766d34c71dac03",
-    "size": 94930968,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.69.exe"
+    "version": "2.5.72",
+    "sha256": "f5a00a57541b03b37321781d312d3034cd250172c2ae97ac3462ebb07d617a2e",
+    "size": 94997219,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.72.exe"
   }
 }
