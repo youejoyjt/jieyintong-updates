@@ -1,18 +1,18 @@
 {
-  "version": "2.5.66",
-  "notes": "V2.5.66：把“切换操作员”“切换账套”按钮移到下方工具栏一行，并去掉下方工具栏的“期末结账”“凭证导入导出”“备份账套”三个按钮。",
-  "publishedAt": "2026-12-19",
+  "version": "2.5.67",
+  "notes": "V2.5.67：填制凭证用首号/前号/后号/尾号浏览凭证保持6行显示；填制凭证（记账凭证）窗口可拖到主界面之外；切换账号时不再闪现其他界面，直接进入所选账号；填制凭证、凭证审核、凭证查询、凭证汇总、凭证记账升级为可自由移动的独立窗口，支持多窗口同时操作并记住窗口位置。",
+  "publishedAt": "2026-12-20",
   "mandatory": false,
   "patch": {
-    "version": "2.5.66",
-    "sha256": "f5f8e99f624e217fe284ac4d55cdc3ed45cfd9ac41c47749751444fda6af5a78",
-    "size": 62109353,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.66_patch.asar"
+    "version": "2.5.67",
+    "sha256": "f192e5ccff3cc564cac5050d4b3b72a5b1d05ca17fb4ef3b0c33272825840c64",
+    "size": 62122717,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.67_patch.asar"
   },
   "installer": {
-    "version": "2.5.66",
-    "sha256": "27c8e93291068aef32e92d407a060541c11a7d985961454fdf5fdcf161f58c8e",
-    "size": 94884494,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.66.exe"
+    "version": "2.5.67",
+    "sha256": "9dc51a4145b64e0130c32f292ec9bc570a93b85a4d126ed9f8441e70815295b5",
+    "size": 94907993,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.67.exe"
   }
 }
