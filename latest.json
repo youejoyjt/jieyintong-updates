@@ -1,18 +1,18 @@
 {
-  "version": "2.5.68",
-  "notes": "V2.5.68：填制凭证（记账凭证）改为纯表单独立窗口，调出时只显示记账凭证表单，不再显示后方的凭证列表和黑色遮罩；记账凭证窗口支持用鼠标按住顶部标题栏拖动，可自由移动到主界面或窗口范围之外，并记住窗口位置。",
+  "version": "2.5.69",
+  "notes": "V2.5.69：修复填制凭证（记账凭证）独立窗口一拖动就逐渐放大、不可控的问题。记账凭证窗口改为无边框纯表单窗口，改用系统原生窗口拖动区域按住顶部标题栏拖动，拖动过程中窗口尺寸保持不变，可自由移动并拖出主界面范围；保留右上角关闭与底部退出按钮。首次升级会自动重置旧版拖动膨胀留下的窗口尺寸，恢复默认位置和大小。",
   "publishedAt": "2026-12-20",
   "mandatory": false,
   "patch": {
-    "version": "2.5.68",
-    "sha256": "9b3e5b7314083de3dccb90d9e0d3f77ff2aa4cfebf08a5224aff35e786046986",
-    "size": 62129737,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.68_patch.asar"
+    "version": "2.5.69",
+    "sha256": "752c7373e52a8e774f0a80db3bb00846dc940ffa79052773d8819e55eee9bd07",
+    "size": 62128948,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.69_patch.asar"
   },
   "installer": {
-    "version": "2.5.68",
-    "sha256": "4df1a9ea1d8c9fc5452a854c545a2245edb50fde88d7046244ee3f16d47310aa",
-    "size": 94903673,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.68.exe"
+    "version": "2.5.69",
+    "sha256": "7308e1a32c0fcb6d6410e9d8aec941e4678a38f0d22d7d594f766d34c71dac03",
+    "size": 94930968,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.69.exe"
   }
 }
