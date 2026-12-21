@@ -1,18 +1,18 @@
 {
-  "version": "2.5.74",
-  "notes": "V2.5.74：数量三栏式明细账的列调整为：年、月、日、凭证号、摘要、借方金额、贷方金额、借/贷、单价、借方数量、贷方数量、余额；自动带入凭证中录入的数量和单价，屏幕显示与 A4 打印预览同步更新且全部列完整显示。",
+  "version": "2.5.75",
+  "notes": "V2.5.75：修复税务服务中北京税务局入口连接不上的问题，北京市电子税务局官方入口更新为 https://etax.beijing.chinatax.gov.cn/ ，点击即可正常打开官网。",
   "publishedAt": "2026-12-21",
   "mandatory": false,
   "patch": {
-    "version": "2.5.74",
-    "sha256": "47675987baa1ffe0b2d9e3a63206d74dcdaf64d2bf6121429a03a9cd09d32d11",
-    "size": 62275858,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.74_patch.asar"
+    "version": "2.5.75",
+    "sha256": "c12d4296179ed936e964049f47b1c177317f905202a2c92b43d7265b7ba889bd",
+    "size": 62276089,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.75_patch.asar"
   },
   "installer": {
-    "version": "2.5.74",
-    "sha256": "5e56240e1a7064f900d8cbae0ff10e2722a34e5238a20a300633ee94ae56f496",
-    "size": 95017502,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.74.exe"
+    "version": "2.5.75",
+    "sha256": "93e0f78878cb79c1d970cef1c90b525584be70cd09e92be0baa3da4f3851253c",
+    "size": 95004432,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.75.exe"
   }
 }
