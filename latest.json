@@ -1,18 +1,18 @@
 {
-  "version": "2.5.77",
-  "notes": "V2.5.77：修复各业务页面当前期间/日期下拉混入报表名称；期间选项按建账月份至最新期间跨年显示（自动隐藏建账前月份）；12 月结账与反结账不再因下一年度已有凭证而被拦截。",
+  "version": "2.5.78",
+  "notes": "V2.5.78：统一各窗口会计期间显示，以期末处理（结账/反结账后的账套当前期间）为准——期末处理到几月，填制凭证、凭证审核、凭证记账、期末处理、往来管理、银行对账、固定资产等窗口页眉、底部会计期间及已打开的新建凭证日期/期间同步显示该月；同时修复期末处理年度切换后反结账按钮被错误禁用、反结账提示残留到其他页面的问题。",
   "publishedAt": "2026-12-21",
   "mandatory": false,
   "patch": {
-    "version": "2.5.77",
-    "sha256": "5fd7d9095c033f0cb56ad1322aa03c93ec097b8830811731e30c339c795d23e7",
-    "size": 62278214,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.77_patch.asar"
+    "version": "2.5.78",
+    "sha256": "0060342d25a29979ebc3641632a0515bc58f6267473a06015b9f5ed9123184d3",
+    "size": 62281792,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.78_patch.asar"
   },
   "installer": {
-    "version": "2.5.77",
-    "sha256": "7fa7133597a8e18d192a1bb196ca9194ee3a52a0b9ec08eea91c3fc7f558c1bd",
-    "size": 95041623,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.77.exe"
+    "version": "2.5.78",
+    "sha256": "cffbcfaaeae38dfaba84232fd8176a4214b79a8dbea88f175abb691df5667992",
+    "size": 95039078,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.78.exe"
   }
 }
