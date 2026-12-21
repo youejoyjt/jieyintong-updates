@@ -1,18 +1,18 @@
 {
-  "version": "2.5.75",
-  "notes": "V2.5.75：修复税务服务中北京税务局入口连接不上的问题，北京市电子税务局官方入口更新为 https://etax.beijing.chinatax.gov.cn/ ，点击即可正常打开官网。",
+  "version": "2.5.76",
+  "notes": "V2.5.76：加宽期末处理「当前期间」下拉框，已结账期间（如 11 期（已结账））文字可完整显示。",
   "publishedAt": "2026-12-21",
   "mandatory": false,
   "patch": {
-    "version": "2.5.75",
-    "sha256": "c12d4296179ed936e964049f47b1c177317f905202a2c92b43d7265b7ba889bd",
+    "version": "2.5.76",
+    "sha256": "690bddd4785f5bb7303c6aca572d924648e044a5fc36da18a94fbb12afc96330",
     "size": 62276089,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.75_patch.asar"
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.76_patch.asar"
   },
   "installer": {
-    "version": "2.5.75",
-    "sha256": "93e0f78878cb79c1d970cef1c90b525584be70cd09e92be0baa3da4f3851253c",
-    "size": 95004432,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.75.exe"
+    "version": "2.5.76",
+    "sha256": "fd88d1f8db26a4e22911e0ed733f314e2fb9d299cf6730c8852d50162e1999b0",
+    "size": 95004190,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.76.exe"
   }
 }
