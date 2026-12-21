@@ -1,18 +1,18 @@
 {
-  "version": "2.5.76",
-  "notes": "V2.5.76：加宽期末处理「当前期间」下拉框，已结账期间（如 11 期（已结账））文字可完整显示。",
+  "version": "2.5.77",
+  "notes": "V2.5.77：修复各业务页面当前期间/日期下拉混入报表名称；期间选项按建账月份至最新期间跨年显示（自动隐藏建账前月份）；12 月结账与反结账不再因下一年度已有凭证而被拦截。",
   "publishedAt": "2026-12-21",
   "mandatory": false,
   "patch": {
-    "version": "2.5.76",
-    "sha256": "690bddd4785f5bb7303c6aca572d924648e044a5fc36da18a94fbb12afc96330",
-    "size": 62276089,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.76_patch.asar"
+    "version": "2.5.77",
+    "sha256": "5fd7d9095c033f0cb56ad1322aa03c93ec097b8830811731e30c339c795d23e7",
+    "size": 62278214,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.77_patch.asar"
   },
   "installer": {
-    "version": "2.5.76",
-    "sha256": "fd88d1f8db26a4e22911e0ed733f314e2fb9d299cf6730c8852d50162e1999b0",
-    "size": 95004190,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.76.exe"
+    "version": "2.5.77",
+    "sha256": "7fa7133597a8e18d192a1bb196ca9194ee3a52a0b9ec08eea91c3fc7f558c1bd",
+    "size": 95041623,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.77.exe"
   }
 }
