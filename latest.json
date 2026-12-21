@@ -1,18 +1,18 @@
 {
-  "version": "2.5.73",
-  "notes": "V2.5.73：账户设置 → 科目设置 → 专项信息（固定资产）中的「折旧费列支科目」改为下拉选择框，按资产类 / 负债类 / 权益类 / 成本类 / 损益类分组列出全部会计科目，选项显示为「科目代码 科目名称」，可直接点选（如 5602004 折旧费、5602 管理费用、4101 制造费用），保存后自动回显；原有手工录入的非标准文本值也会保留，不会丢失。",
+  "version": "2.5.74",
+  "notes": "V2.5.74：数量三栏式明细账的列调整为：年、月、日、凭证号、摘要、借方金额、贷方金额、借/贷、单价、借方数量、贷方数量、余额；自动带入凭证中录入的数量和单价，屏幕显示与 A4 打印预览同步更新且全部列完整显示。",
   "publishedAt": "2026-12-21",
   "mandatory": false,
   "patch": {
-    "version": "2.5.73",
-    "sha256": "1771dbceeb288c73626410650df6725bc1f6ba689e6094f43d89a395087fd36b",
-    "size": 62274761,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.73_patch.asar"
+    "version": "2.5.74",
+    "sha256": "47675987baa1ffe0b2d9e3a63206d74dcdaf64d2bf6121429a03a9cd09d32d11",
+    "size": 62275858,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.74_patch.asar"
   },
   "installer": {
-    "version": "2.5.73",
-    "sha256": "17df7e412996d2ad77a61335e778fb51b86a11d7d4e5b96c96a2b19bfb820491",
-    "size": 95010300,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.73.exe"
+    "version": "2.5.74",
+    "sha256": "5e56240e1a7064f900d8cbae0ff10e2722a34e5238a20a300633ee94ae56f496",
+    "size": 95017502,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.74.exe"
   }
 }
