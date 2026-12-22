@@ -1,18 +1,18 @@
 {
-  "version": "2.5.78",
-  "notes": "V2.5.78：统一各窗口会计期间显示，以期末处理（结账/反结账后的账套当前期间）为准——期末处理到几月，填制凭证、凭证审核、凭证记账、期末处理、往来管理、银行对账、固定资产等窗口页眉、底部会计期间及已打开的新建凭证日期/期间同步显示该月；同时修复期末处理年度切换后反结账按钮被错误禁用、反结账提示残留到其他页面的问题。",
-  "publishedAt": "2026-12-21",
+  "version": "2.5.79",
+  "notes": "V2.5.79：凭证汇总打印预览新增“双列横排（A4 横向）/单列竖排（A4 纵向）”版式切换；主界面工具栏“会计报表”后新增“期末处理”按钮；自定义报表取数公式支持按函数分别取期末余额、本期借方发生额、本期贷方发生额、年借方发生额、年贷方发生额（QM/JF/DF/NJF/NDF，与资产负债表、利润表取数规则一致）。",
+  "publishedAt": "2026-12-22",
   "mandatory": false,
   "patch": {
-    "version": "2.5.78",
-    "sha256": "0060342d25a29979ebc3641632a0515bc58f6267473a06015b9f5ed9123184d3",
-    "size": 62281792,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.78_patch.asar"
+    "version": "2.5.79",
+    "sha256": "32d535a2a0d3018cb871f638f24acc69762f86f66f648280d3acbc75a6a0f906",
+    "size": 62306194,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.79_patch.asar"
   },
   "installer": {
-    "version": "2.5.78",
-    "sha256": "cffbcfaaeae38dfaba84232fd8176a4214b79a8dbea88f175abb691df5667992",
-    "size": 95039078,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.78.exe"
+    "version": "2.5.79",
+    "sha256": "42cefb67320f65546ec3051f0aad6f939c620214a943c908d57b341997822019",
+    "size": 95026083,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.79.exe"
   }
 }
