@@ -1,18 +1,18 @@
 {
-  "version": "2.5.80",
-  "notes": "V2.5.80：新建账套新增“小规模纳税人 / 一般纳税人”身份选项；凭证汇总打印预览去掉版式提示文字，保留双列横排 / 单列竖排图标切换；企业会计准则账套按提供资料重做资产负债表（会企01表）、利润表（会企02表）、现金流量表（会企03表）格式；企业会计准则会计科目替换为《企业会计准则科目表（规范版）》，并同步更新取数公式、自动转账模板、期末结转与现金流量分类规则。",
+  "version": "2.5.81",
+  "notes": "V2.5.81：启动页核算单位（账套）选择列表的序号去掉“号”字，仅显示 1、2、3、4；内置一套采用企业会计准则（2021 规范版科目）的工业企业演示账套——恒达精密制造有限公司，期间为 2026 年 11 月至 2027 年 1 月共 3 个月，包含 8 项固定资产卡片、逐月折旧计提与制造费用/研发/管理/销售费用分配、成本归集与完工入库、销售收入与成本结转、税费及期末结转；同时修正首页账套信息“启用期间”显示为建账启用月份。",
   "publishedAt": "2026-12-22",
   "mandatory": false,
   "patch": {
-    "version": "2.5.80",
-    "sha256": "e1d82caa70a6987201b4c3f28f605e830e0681b0dd2dceeaefd1d2e1c1fd78da",
-    "size": 62368551,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.80_patch.asar"
+    "version": "2.5.81",
+    "sha256": "0498699a11b8a25b4d4465ba75637b1c57878335fbc795d7536f27a142eecd16",
+    "size": 62410356,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_2.5.81_patch.asar"
   },
   "installer": {
-    "version": "2.5.80",
-    "sha256": "6865a3cffd0c352f8fdcbea90dcac2d106770ce82feed9a51c002da129445303",
-    "size": 95116341,
-    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.80.exe"
+    "version": "2.5.81",
+    "sha256": "d2511c9f2ed15721c61d93943de003b01d1986be3919bcc7f44412c00ea835a1",
+    "size": 95132133,
+    "url": "https://yjpass.com/jyt/updates/JieYinTong_Setup_2.5.81.exe"
   }
 }
